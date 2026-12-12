@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Khan Al Saboun (@khanalsabounlebanon)</title>
+<meta name="description" content="Khan Al Saboun on Lugar">
+<meta name="theme-color" content="#ebf1ed">
+<meta name="generator" content="Lugar page engine (links)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Khan Al Saboun">
+<meta property="og:description" content="Khan Al Saboun on Lugar">
+<meta property="og:image" content="./img/brand.jpg">
+<link rel="icon" href="./img/brand.jpg">
+<style>
+:root{--paper:#ebf1ed;--surface:#fafcfa;--line:#cadbd0;--ink:#0a170f;--muted:#1c4029;--brand:#255435;--on-brand:#ffffff;--cols:2}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,p,dl,dd{margin:0}
+.page{width:100%;max-width:560px;margin:0 auto;padding:30px 20px calc(44px + env(safe-area-inset-bottom));min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.page > .foot{margin-top:auto}
+.cover{margin:0 0 22px;border-radius:16px;overflow:hidden;background:var(--surface);aspect-ratio:12/5}
+.cover img{width:100%;height:100%;object-fit:cover}
+.ident{display:flex;align-items:center;gap:14px}
+.ident__face,.ident__mono{flex:none;width:68px;height:68px;border-radius:50%;object-fit:cover;background:var(--surface);box-shadow:0 0 0 1px var(--line)}
+.ident__mono{display:grid;place-items:center;background:var(--brand);color:var(--on-brand);font-size:22px;font-weight:700;letter-spacing:.02em}
+.ident__text{min-width:0}
+.name{font-size:clamp(25px,7.4vw,31px);line-height:1.06;letter-spacing:-.024em;font-weight:750;overflow-wrap:anywhere}
+.handle{margin-top:5px;font-size:13.5px;color:var(--muted);overflow-wrap:anywhere}
+.bio{margin-top:18px;font-size:16px;line-height:1.55;max-width:34ch;overflow-wrap:anywhere}
+.stats{margin-top:18px;display:flex;gap:22px}
+.stats li{display:flex;flex-direction:column;gap:1px}
+.stats b{font-size:17px;font-weight:700;letter-spacing:-.01em;color:var(--brand)}
+.stats span{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.links{margin-top:22px}
+.links--empty{margin-top:22px;border:1px dashed var(--line);border-radius:14px;padding:18px 16px}
+.links__empty{font-size:13.5px;line-height:1.5;color:var(--muted);text-align:center}
+.links ul li:first-child .link{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.links ul li:first-child .link__ico{color:var(--on-brand)}
+.links ul li:first-child .link__host{color:var(--on-brand);opacity:.8}
+.links ul{display:flex;flex-direction:column;gap:10px}
+.link{display:flex;align-items:center;gap:12px;min-height:58px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.link__ico{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;color:var(--brand)}
+.ico{width:20px;height:20px;display:block}
+.link__text{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+.link__title{font-size:15px;font-weight:600;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.link__host{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.link__chev{flex:none;width:16px;height:16px;color:var(--muted);opacity:.65}
+.actions{margin-top:26px}
+.actions__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.action{display:flex;flex-direction:column;gap:6px;min-height:104px;padding:15px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.action__ico{color:var(--brand)}
+.action__ico .ico{width:22px;height:22px}
+.action__title{font-size:14.5px;font-weight:650;line-height:1.25}
+.action__host{margin-top:auto;font-size:11.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.action--primary{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.action--primary .action__ico,.action--primary .action__host{color:var(--on-brand);opacity:.92}
+.actions__grid--one .action{flex-direction:row;align-items:center;gap:14px;min-height:64px}
+.actions__grid--one .action__host{margin-top:0;margin-left:auto}
+.shop{margin-top:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 12px}
+.product{display:flex;flex-direction:column;gap:9px}
+.product__frame{position:relative;display:block;aspect-ratio:1/1;border-radius:12px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.product__img{width:100%;height:100%;object-fit:cover}
+.product__mono{position:absolute;inset:0;display:grid;place-items:center;font-size:26px;font-weight:700;color:var(--brand);letter-spacing:.02em}
+.product__body{display:flex;flex-direction:column;gap:2px;min-width:0}
+.product__name{font-size:14.5px;font-weight:600;line-height:1.3}
+.product__price{font-size:13.5px;color:var(--muted)}
+.product__was{margin-left:6px;text-decoration:line-through;opacity:.7}
+.product__meta{font-size:12px;color:var(--muted)}
+.services{margin-top:28px}
+.services__list{display:flex;flex-direction:column;gap:12px}
+.service{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.service__head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.service__name{font-size:17px;font-weight:680;line-height:1.25;letter-spacing:-.01em}
+.service__price{flex:none;font-size:14.5px;font-weight:650;color:var(--brand)}
+.service__sub{margin-top:6px;font-size:14px;line-height:1.5;color:var(--muted)}
+.chips{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+.chip--time{font-variant-numeric:tabular-nums;color:var(--muted)}
+.gallery{margin-top:24px}
+.gallery__strip{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gallery__strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;background:var(--surface)}
+.gallery__lead{grid-column:1/-1}
+.gallery__lead img{aspect-ratio:4/5;border-radius:14px}
+.tile{display:block;position:relative;border-radius:12px;overflow:hidden}
+.tile__cap{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 14px;font-size:13px;line-height:1.4;color:#fff;background:linear-gradient(to top,rgba(0,0,0,.68),rgba(0,0,0,0));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.contact{margin-top:28px}
+.contact__list{display:flex;flex-direction:column;gap:10px}
+.row{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:start;padding-top:10px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0;padding-top:0}
+.row dt{display:flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.row__ico{width:15px;height:15px;flex:none}
+.row dd{font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.row dd a{border-bottom:1px solid var(--line)}
+.foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:7px;justify-content:center;font-size:11.5px;color:var(--muted)}
+.foot__sep{opacity:.6}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:6px}
+@media (min-width:640px){
+  .gallery__strip{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:720px){
+  .page{max-width:700px;padding:60px 36px 72px}
+  .ident__face,.ident__mono{width:80px;height:80px}
+  .name{font-size:36px}
+  .bio{font-size:17px;max-width:46ch}
+  .grid--3{grid-template-columns:repeat(3,1fr)}
+  .grid{gap:20px 16px}
+  .product__name{font-size:15px}
+  .product__price{font-size:14px}
+  .actions__grid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  .gallery__strip{grid-template-columns:repeat(3,1fr);gap:10px}
+  .gallery__lead{grid-column:1/-1}
+  .gallery__lead img{aspect-ratio:16/9}
+  .service{padding:20px}
+  .links ul{max-width:560px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body class="page--links">
+<main class="page">
+    <header class="ident">
+      <img class="ident__face" src="./img/1.jpg" alt="Khan Al Saboun" width="88" height="88" decoding="async">
+      <div class="ident__text">
+        <h1 class="name">Khan Al Saboun</h1>
+        <p class="handle">@khanalsabounlebanon</p>
+      </div>
+    </header>    <ul class="stats" aria-label="Account">
+<li><b>223K</b><span>followers</span></li>
+<li><b>3.6K</b><span>posts</span></li>
+    </ul>
+    <nav class="links" aria-label="Links">
+      <ul>
+      <li><a class="link" href="https://www.instagram.com/khanalsabounlebanon/" rel="noopener" target="_blank">
+        <span class="link__ico" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.2 12h17.6M12 3.1c2.6 0 4.7 4 4.7 8.9s-2.1 8.9-4.7 8.9-4.7-4-4.7-8.9 2.1-8.9 4.7-8.9Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <span class="link__text"><span class="link__title">Instagram profile</span><span class="link__host">@khanalsabounlebanon</span></span>
+        <svg class="link__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></li>
+      </ul>
+    </nav>
+    <section class="gallery" aria-label="Pictures">
+      <ul class="gallery__strip">
+        <li class="gallery__lead"><a class="tile" href="https://www.instagram.com/p/Dg0UuqDymUg/" rel="noopener" target="_blank"><img src="./img/2.jpg" alt="لأنّ التقدير بيبلّش من التفاصيل الصغيرة… ♥️
+هدايا بتعبّر عن الامتنان، بتوقيع خان الصابون. 🎁✨
+
+📍 خان الصابون | فرع ال Mina 
+79 19 91 21 📲
+. 
+. 
+. 
+#mina #خان_الصابون #khanalsabounlebanon #explore" loading="lazy" decoding="async"><span class="tile__cap">لأنّ التقدير بيبلّش من التفاصيل الصغيرة… ♥️
+هدايا بتعبّر عن الامتنان، بتوقيع خان الصابون. </span></a></li>
+        <li class=""><a class="tile" href="https://www.instagram.com/p/Dgz5QFFS33e/" rel="noopener" target="_blank"><img src="./img/3.jpg" alt="ما في غير خان الصابون يدلّع العروس متل ما لازم 🤭 
+خصوصي إذا عرسها بليلة الكريسماس! 🎄🤍
+
+ 📍خان الصابون | اوتستراد المنيه 
+81 177 832 📲
+
+.
+.
+.
+#خان_الصابون #explore #fypppppppppppppppシ゚viral" loading="lazy" decoding="async"></a></li>
+        <li class=""><a class="tile" href="https://www.instagram.com/p/DgzW1j_yv-s/" rel="noopener" target="_blank"><img src="./img/4.jpg" alt="هالميلاد، خلي لكل ضيف على سفرتك ذكرى مميّزة! 🎄✨ 
+سوفينير من خان الصابون، العزيمه بتخلص بس ذكرى بضل 🫠♥️ 
+
+79 137 414 📲
+. 
+. 
+. 
+#خان_الصابون #handcrafted #لبنان #khanalsabounlebanon" loading="lazy" decoding="async"></a></li>
+        <li class=""><a class="tile" href="https://www.instagram.com/p/DgxvQRCR1Fs/" rel="noopener" target="_blank"><img src="./img/5.jpg" alt="سحر العيد بتفاصيله، وفخامة الهدية باختيارها. 🎄✨ Men’s Collection | Khan Al Saboun 🎁 لبعد ما حجز هديته شو ناطر 🫠♥️
+.
+.
+.
+#خان_الصابون #khanalsabounlebanon #men" loading="lazy" decoding="async"></a></li>
+        <li class=""><a class="tile" href="https://www.instagram.com/p/DgxbVftSFiI/" rel="noopener" target="_blank"><img src="./img/6.jpg" alt="كريسماس ما بيكمل الا بعطر خان الصابون ✨🎄
+من قلب جبال للعالم ♥️✨🎁
+
+📍خان الصابون | جبيل 
+70173 401📲
+. 
+. 
+. 
+#خان_الصابون #jbeil #لبنان #christmas" loading="lazy" decoding="async"></a></li>
+        <li class=""><a class="tile" href="https://www.instagram.com/p/DgwrK-Wy9Z7/" rel="noopener" target="_blank"><img src="./img/7.jpg" alt="كل أسرار الشتوية بكولكشن واحد! ❄️ 
+عيشوا الدفا والعناية مع خان الصابون. 🤍
+اطلبوا الـ Winter Collection هلّق ✨
+. 
+. 
+. 
+#winter #خان_الصابون #لبنان #explore #منتجات_طبيعية" loading="lazy" decoding="async"></a></li>
+      </ul>
+    </section>
+    <footer class="foot"><span>@khanalsabounlebanon</span><span class="foot__sep" aria-hidden="true">·</span><span>Made with Lugar</span></footer>
+</main>
+</body>
+</html>
